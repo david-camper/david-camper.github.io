@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Resume - Personal Bootstrap Template</title>
-  <meta name="description" content="">
+  <title>Music | Excalibur</title>
+  <meta name="description" content="Beyond The Stars Radio: music by Excalibur, playing nonstop.">
   <meta name="keywords" content="">
 
   <!-- Favicons -->
@@ -26,6 +26,7 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet"> <link href="assets/css/fonts.css" rel="stylesheet">
+  <link href="assets/css/music.css" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: Personal
@@ -36,41 +37,24 @@
   ======================================================== -->
 </head>
 
-<body class="resume-page">
+<body class="music-page">
 
   <header id="header" class="header d-flex align-items-center fixed-top">
     <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
 
       <a href="home.html" class="logo d-flex align-items-center">
         <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="assets/img/logo.webp" alt=""> -->
-        <h1 class="sitename">Personal</h1>
+        <img src="assets/img/logo-name.png" alt="Excalibur">
+        <!--<h1 class="sitename">Excalibur</h1>-->
       </a>
 
       <nav id="navmenu" class="navmenu">
         <ul>
           <li><a href="home.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="resume.html" class="active">Resume</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="portfolio.html">Portfolio</a></li>
-          <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-            <ul>
-              <li><a href="#">Dropdown 1</a></li>
-              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-                <ul>
-                  <li><a href="#">Deep Dropdown 1</a></li>
-                  <li><a href="#">Deep Dropdown 2</a></li>
-                  <li><a href="#">Deep Dropdown 3</a></li>
-                  <li><a href="#">Deep Dropdown 4</a></li>
-                  <li><a href="#">Deep Dropdown 5</a></li>
-                </ul>
-              </li>
-              <li><a href="#">Dropdown 2</a></li>
-              <li><a href="#">Dropdown 3</a></li>
-              <li><a href="#">Dropdown 4</a></li>
-            </ul>
-          </li>
+          <li><a href="about.html">Bio</a></li>
+          <li><a href="resume.html" class="active">Music</a></li>
+          <li><a href="services.html">Shows</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
@@ -81,111 +65,101 @@
 
   <main class="main">
 
-    <!-- Page Title -->
-    <div class="page-title" data-aos="fade">
-      <div class="heading">
-        <div class="container">
-          <div class="row d-flex justify-content-center text-center">
-            <div class="col-lg-8">
-              <h1>Resume</h1>
-              <p class="mb-0">Odio et unde deleniti. Deserunt numquam exercitationem. Officiis quo odio sint voluptas consequatur ut a odio voluptatem. Sit dolorum debitis veritatis natus dolores. Quasi ratione sint. Sit quaerat ipsum dolorem.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-      <nav class="breadcrumbs">
-        <div class="container">
-          <ol>
-            <li><a href="home.html">Home</a></li>
-            <li class="current">Resume</li>
-          </ol>
-        </div>
-      </nav>
-    </div><!-- End Page Title -->
-
-    <!-- Resume Section -->
-    <section id="resume" class="resume section">
-
+    <!-- Music Section -->
+    <section id="music" class="music-section dark-background">
       <div class="container">
 
-        <div class="row">
+        <h1 class="music-title">MUSIC</h1>
+        <p class="music-kicker">Beyond The Stars Radio</p>
+        <p class="music-intro">Press Tune In and the station plays the whole catalog from the top, then loops. Pick any song from the list to jump to it.</p>
 
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Sumary</h3>
+        <div class="row gx-lg-5 gy-4">
 
-            <div class="resume-item pb-0">
-              <h4>Brandon Johnson</h4>
-              <p><em>Innovative and deadline-driven Graphic Designer with 3+ years of experience designing and developing user-centered digital/print marketing material from initial concept to final, polished deliverable.</em></p>
-              <ul>
-                <li>Portland par 127,Orlando, FL</li>
-                <li>(123) 456-7891</li>
-                <li>alice.barkley@example.com</li>
-              </ul>
-            </div><!-- Edn Resume Item -->
+          <!-- Now playing -->
+          <div class="col-lg-5">
+            <div class="radio-panel is-empty" id="radioPanel">
+              <div class="radio-live">Beyond The Stars Radio</div>
 
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>Master of Fine Arts &amp; Graphic Design</h4>
-              <h5>2015 - 2016</h5>
-              <p><em>Rochester Institute of Technology, Rochester, NY</em></p>
-              <p>Qui deserunt veniam. Et sed aliquam labore tempore sed quisquam iusto autem sit. Ea vero voluptatum qui ut dignissimos deleniti nerada porti sand markend</p>
-            </div><!-- Edn Resume Item -->
+              <div class="radio-cover-wrap">
+                <img id="radioCover" class="is-loading" alt="" decoding="async">
+              </div>
 
-            <div class="resume-item">
-              <h4>Bachelor of Fine Arts &amp; Graphic Design</h4>
-              <h5>2010 - 2014</h5>
-              <p><em>Rochester Institute of Technology, Rochester, NY</em></p>
-              <p>Quia nobis sequi est occaecati aut. Repudiandae et iusto quae reiciendis et quis Eius vel ratione eius unde vitae rerum voluptates asperiores voluptatem Earum molestiae consequatur neque etlon sader mart dila</p>
-            </div><!-- Edn Resume Item -->
+              <h2 class="radio-title" id="radioTitle">Loading the station...</h2>
+              <p class="radio-artist" id="radioArtist"></p>
+              <p class="radio-credits">
+                <span><b class="lbl">Lyrics</b><span id="radioLyrics"></span></span>
+                <span><b class="lbl">Production</b><span id="radioProd"></span></span>
+              </p>
 
+              <div class="radio-seek-row">
+                <time id="radioCur">0:00</time>
+                <input type="range" id="radioSeek" min="0" max="100" value="0" step="1" aria-label="Seek">
+                <time id="radioDur">0:00</time>
+              </div>
+
+              <div class="radio-controls">
+                <button class="radio-btn" id="radioPrev" type="button" aria-label="Previous track"><i class="bi bi-skip-start-fill"></i></button>
+                <button class="radio-btn radio-main" id="radioPlay" type="button" aria-label="Tune in">
+                  <i class="bi bi-play-fill" id="radioPlayIcon" aria-hidden="true"></i><span id="radioPlayLabel">Tune In</span>
+                </button>
+                <button class="radio-btn" id="radioNext" type="button" aria-label="Next track"><i class="bi bi-skip-end-fill"></i></button>
+                <button class="radio-btn" id="radioShuffle" type="button" aria-label="Shuffle" aria-pressed="false" title="Shuffle"><i class="bi bi-shuffle"></i></button>
+                <div class="radio-volume">
+                  <button class="radio-btn" id="radioMute" type="button" aria-label="Mute"><i class="bi bi-volume-up-fill"></i></button>
+                  <input type="range" id="radioVol" min="0" max="1" step="0.05" value="0.8" aria-label="Volume">
+                </div>
+              </div>
+
+              <p class="radio-status" id="radioStatus" role="status" aria-live="polite"></p>
+            </div>
           </div>
 
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <h3 class="resume-title">Professional Experience</h3>
-            <div class="resume-item">
-              <h4>Senior graphic design specialist</h4>
-              <h5>2019 - Present</h5>
-              <p><em>Experion, New York, NY </em></p>
-              <ul>
-                <li>Lead in the design, development, and implementation of the graphic, layout, and production communication materials</li>
-                <li>Delegate tasks to the 7 members of the design team and provide counsel on all aspects of the project. </li>
-                <li>Supervise the assessment of all graphic materials in order to ensure quality and accuracy of the design</li>
-                <li>Oversee the efficient use of production project budgets ranging from $2,000 - $25,000</li>
-              </ul>
-            </div><!-- Edn Resume Item -->
-
-            <div class="resume-item">
-              <h4>Graphic design specialist</h4>
-              <h5>2017 - 2018</h5>
-              <p><em>Stepping Stone Advertising, New York, NY</em></p>
-              <ul>
-                <li>Developed numerous marketing programs (logos, brochures,infographics, presentations, and advertisements).</li>
-                <li>Managed up to 5 projects or tasks at a given time while under pressure</li>
-                <li>Recommended and consulted with clients on the most appropriate graphic design</li>
-                <li>Created 4+ design presentations and proposals a month for clients and account managers</li>
-              </ul>
-            </div><!-- Edn Resume Item -->
-
+          <!-- Track list -->
+          <div class="col-lg-7 radio-list">
+            <div class="radio-list-head">
+              <h2>Playlist</h2>
+              <span id="radioCount"></span>
+            </div>
+            <ol class="radio-queue" id="radioQueue" aria-label="Playlist"></ol>
           </div>
 
         </div>
 
-      </div>
+        <div class="listen-elsewhere">
+          <h3 class="listen-title">Listen Elsewhere</h3>
+          <div class="listen-links">
+            <a class="listen-btn" href="https://open.spotify.com/artist/2zyBDIRraLZJ1yF3kB5Vmm?si=mUFWLoXuSeGypiPB1VAiWQ" target="_blank" rel="noopener">Spotify</a>
+            <a class="listen-btn" href="https://music.apple.com/us/artist/excalibur/1498409503" target="_blank" rel="noopener">Apple Music</a>
+            <a class="listen-btn" href="https://music.youtube.com/@officialexcalibur707?si=QomWgudNi6DC924S&amp;drli=1" target="_blank" rel="noopener">YouTube Music</a>
+            <a class="listen-btn" href="https://soundcloud.com/excalibur707?utm_source=clipboard&amp;utm_medium=text&amp;utm_campaign=social_sharing" target="_blank" rel="noopener">SoundCloud</a>
+            <a class="listen-btn" href="https://tidal.com/artist/35617989/u" target="_blank" rel="noopener">Tidal</a>
+          </div>
+        </div>
 
-    </section><!-- /Resume Section -->
+      </div>
+    </section><!-- /Music Section -->
 
   </main>
 
   <footer id="footer" class="footer dark-background">
     <div class="container">
-      <h3 class="sitename">Personal</h3>
-      <p>Et aut eum quis fuga eos sunt ipsa nihil. Labore corporis magni eligendi fuga maxime saepe commodi placeat.</p>
+      <h3 class="sitename">A Rested Version</h3>
+      <p>The version of me that needs rest feels like folklore,<br>
+        As if that version of myself was buried under deadlines, landlines and linebreaks,<br>
+        Wivestales of sleep, told lovingly, but fall on deaf ears,<br>
+        I can hear it now...<br>
+      <br>
+      Despite my nocturnal habits, I've got the head of an Ox,<br> 
+      And won't realize that version of me is not the distant memory I make it out to be,<br>
+      The version of me that needs rest exists,<br>
+      Not in distant memories, but in the mirror.<br>
+      -Ex </p>
       <div class="social-links d-flex justify-content-center">
-        <a href=""><i class="bi bi-twitter-x"></i></a>
-        <a href=""><i class="bi bi-facebook"></i></a>
-        <a href=""><i class="bi bi-instagram"></i></a>
+        <a href="https://x.com/Excalibur707?s=09"><i class="bi bi-twitter-x"></i></a>
+        <a href="https://www.facebook.com/david.camper.2025/"><i class="bi bi-facebook"></i></a>
+        <a href="https://www.instagram.com/excalibur_707/"><i class="bi bi-instagram"></i></a>
         <a href=""><i class="bi bi-skype"></i></a>
-        <a href=""><i class="bi bi-linkedin"></i></a>
+        <a href="https://www.linkedin.com/in/excalibur707/"><i class="bi bi-linkedin"></i></a>
       </div>
       <div class="container">
         <div class="copyright">
@@ -223,6 +197,7 @@
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
 
+  <script src="assets/js/radio.js"></script>
 </body>
 
 </html>
