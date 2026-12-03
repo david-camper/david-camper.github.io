@@ -1,0 +1,30 @@
+{
+  "_help": "Edit this file to update the Shows page. 'upcoming' = future dates (past dates hide themselves). 'performances' = the YouTube archive, newest first by date. Each performance needs a unique 'id' (lowercase letters, numbers, dashes). Never change an id after it has votes, or its votes are lost. 'youtube' is the 11-character video ID from the link (youtu.be/THIS_PART). 'description' is optional.",
+  "upcoming": [],
+  "performances": [
+    {
+      "id": "solano-county-fairgrounds-2026-06-13",
+      "title": "Solano County Fairgrounds",
+      "location": "Vallejo, CA",
+      "date": "2026-06-13",
+      "youtube": "2my4eG0aJuo",
+      "description": ""
+    },
+    {
+      "id": "sofresh-kickback-2026-05-16",
+      "title": "SoFresh Kickback",
+      "location": "Vallejo, CA",
+      "date": "2026-05-16",
+      "youtube": "7Vu59rowroM",
+      "description": ""
+    },
+    {
+      "id": "suisun-juneteenth-festival-2023-06-17",
+      "title": "Suisun City Juneteenth Festival",
+      "location": "Suisun City, CA",
+      "date": "2023-06-17",
+      "youtube": "fpqfIrer1vo",
+      "description": ""
+    }
+  ]
+}

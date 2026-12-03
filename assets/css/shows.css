@@ -1,0 +1,129 @@
+/* ==============================================================
+   Excalibur - Shows page
+   Load on services.html only, AFTER main.css and fonts.css.
+   ============================================================== */
+
+:root { --header-h: 80px; --line: rgba(255, 255, 255, 0.12); }
+
+.shows-page .header {
+  --background-color: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.shows-section {
+  position: relative;
+  padding: calc(var(--header-h) + 9vh) 0 12vh;
+  background:
+    radial-gradient(1000px 560px at 12% 0%, rgba(98, 198, 255, 0.11), transparent 70%),
+    radial-gradient(800px 480px at 100% 100%, rgba(98, 198, 255, 0.06), transparent 70%),
+    #05070c;
+  min-height: 100vh;
+}
+
+.shows-title {
+  font-family: var(--heading-font);
+  font-weight: 900;
+  font-size: clamp(2.8rem, 6vw, 4.8rem);
+  letter-spacing: 0.08em;
+  line-height: 1;
+  margin: 0 0 0.3em;
+  color: #fff;
+}
+.shows-kicker {
+  font-family: var(--heading-font);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--accent-color);
+  margin: 0 0 1.4rem;
+  position: relative;
+  padding-bottom: 1rem;
+}
+.shows-kicker::after { content: ""; position: absolute; left: 0; bottom: 0; width: 3.5em; height: 2px; background: var(--accent-color); }
+.shows-intro { font-family: var(--default-font); font-size: 1.2rem; line-height: 1.7; color: rgba(255,255,255,.85); max-width: 52ch; margin: 0 0 3rem; }
+
+.shows-h {
+  font-family: var(--heading-font);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #fff;
+  margin: 0 0 1.2rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--line);
+}
+.shows-h-archive { margin-top: 4.5rem; margin-bottom: 0.8rem; }
+.shows-sub { font-size: 1.1rem; color: rgba(255,255,255,.7); margin: 0 0 1.8rem; }
+
+/* Upcoming */
+.shows-empty {
+  border: 1px solid var(--line);
+  border-left: 2px solid var(--accent-color);
+  background: rgba(255,255,255,.03);
+  padding: 1.4rem 1.6rem;
+  max-width: 70ch;
+}
+.shows-empty p { margin: 0; font-size: 1.15rem; line-height: 1.7; color: rgba(255,255,255,.85); }
+.shows-empty a, p.shows-empty a { color: var(--accent-color); text-decoration: none; border-bottom: 1px solid rgba(98,198,255,.4); }
+.shows-empty a:hover { border-bottom-color: var(--accent-color); }
+
+.show-dates { list-style: none; margin: 0; padding: 0; }
+.show-date { display: flex; align-items: center; gap: 1.6rem; padding: 1.2rem 0; border-bottom: 1px solid var(--line); }
+.show-when { flex: 0 0 72px; text-align: center; border: 1px solid var(--accent-color); padding: .5rem 0; }
+.show-when b { display: block; font-family: var(--heading-font); font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; color: var(--accent-color); }
+.show-when span { font-family: var(--heading-font); font-weight: 900; font-size: 1.9rem; color: #fff; line-height: 1.1; }
+.show-info { flex: 1; min-width: 0; }
+.show-info h3 { font-family: var(--heading-font); font-size: 1.15rem; letter-spacing: .08em; margin: 0 0 .3rem; color: #fff; }
+.show-info p { margin: 0; font-size: 1.1rem; color: rgba(255,255,255,.75); }
+.show-info .show-note { margin-top: .3rem; font-size: 1rem; color: rgba(255,255,255,.6); }
+.show-link { flex: none; font-family: var(--heading-font); font-weight: 700; font-size: .85rem; letter-spacing: .18em; text-transform: uppercase; color: #fff; text-decoration: none; border: 1px solid rgba(255,255,255,.85); padding: .7em 1.4em; transition: background .3s, color .3s, border-color .3s; }
+.show-link:hover, .show-link:focus-visible { background: var(--accent-color); border-color: var(--accent-color); color: #000; }
+
+/* Archive cards */
+.perf-card { height: 100%; border: 1px solid var(--line); background: rgba(255,255,255,.03); display: flex; flex-direction: column; transition: border-color .3s; }
+.perf-card:hover { border-color: rgba(98,198,255,.45); }
+
+.perf-thumb, .perf-embed { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; margin: 0; border: 0; background: #000; overflow: hidden; cursor: pointer; }
+.perf-embed { cursor: default; }
+.perf-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease, opacity .3s; opacity: .9; }
+.perf-thumb:hover img { transform: scale(1.04); opacity: 1; }
+.perf-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.perf-play { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border: 2px solid #fff; border-radius: 50%; background: rgba(0,0,0,.55); display: flex; align-items: center; justify-content: center; color: #fff; font-size: 2rem; transition: background .3s, color .3s, border-color .3s; }
+.perf-thumb:hover .perf-play, .perf-thumb:focus-visible .perf-play { background: var(--accent-color); border-color: var(--accent-color); color: #000; }
+.perf-thumb:focus-visible { outline: 2px solid var(--accent-color); outline-offset: -4px; }
+
+.perf-body { padding: 1.2rem 1.3rem 1.4rem; display: flex; flex-direction: column; flex: 1; }
+.perf-meta { font-family: var(--heading-font); font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: var(--accent-color); margin: 0 0 .5rem; }
+.perf-title { font-family: var(--heading-font); font-weight: 700; font-size: 1.2rem; letter-spacing: .05em; line-height: 1.3; color: #fff; margin: 0 0 .6rem; }
+.perf-desc { font-size: 1.05rem; line-height: 1.6; color: rgba(255,255,255,.75); margin: 0 0 .8rem; }
+.perf-actions { margin-top: auto; padding-top: 1rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+
+.vote-btn { display: inline-flex; align-items: center; gap: .55em; min-height: 44px; padding: .5em 1.1em; background: rgba(0,0,0,.3); border: 1px solid rgba(255,255,255,.85); color: #fff; font-family: var(--heading-font); font-weight: 700; font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; cursor: pointer; transition: background .3s, color .3s, border-color .3s; }
+.vote-btn i { font-size: 1.2rem; line-height: 1; }
+.vote-count { min-width: 1.6em; padding-left: .7em; margin-left: .2em; border-left: 1px solid currentColor; text-align: center; font-variant-numeric: tabular-nums; }
+.vote-btn:hover, .vote-btn:focus-visible { background: var(--accent-color); border-color: var(--accent-color); color: #000; }
+.vote-btn.is-on { background: var(--accent-color); border-color: var(--accent-color); color: #000; }
+.vote-btn.is-on:hover { background: transparent; color: #fff; border-color: #fff; }
+.vote-btn:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.vote-btn:disabled { opacity: .6; cursor: progress; }
+
+.perf-yt { font-family: var(--heading-font); font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.6); text-decoration: none; }
+.perf-yt:hover { color: var(--accent-color); }
+
+.shows-status { min-height: 1.6em; margin: 1.6rem 0 0; font-size: 1.05rem; color: var(--accent-color); }
+
+/* Turnstile prompt (only visible if Cloudflare asks for a check) */
+.ts-box { display: none; position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 9999; background: #05070c; border: 1px solid var(--accent-color); padding: 1rem 1.2rem; text-align: center; }
+.ts-box.is-open { display: block; }
+.ts-box p { margin: 0 0 .6rem; font-family: var(--heading-font); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: #fff; }
+
+@media (max-width: 768px) {
+  :root { --header-h: 64px; }
+  .shows-section { padding-top: calc(var(--header-h) + 6vh); }
+  .show-date { flex-wrap: wrap; gap: 1rem; }
+  .show-link { width: 100%; text-align: center; }
+  .perf-actions { flex-wrap: wrap; }
+}
